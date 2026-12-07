@@ -1,6 +1,7 @@
 # goal
 geometry_msgs/PointStamped destination                  # route destination
 geometry_msgs/PointStamped[] intermediate_destinations  # route should be planned over those points (could be empty) 
+geometry_msgs/PointStamped[] excluded_points            # lanelets at these points must not be used
 ---
 # result
 bool destination_reached                                # if destination was reached
